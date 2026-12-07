@@ -1,0 +1,12 @@
+# Procesar 3 órdenes
+.\.venv\Scripts\python.exe ffscraper.py survey --all --limit 3 --with-media
+
+# Ver el estado
+.\.venv\Scripts\python.exe ffscraper.py estado
+
+# Retomar (mismo comando: salta las OK)
+.\.venv\Scripts\python.exe ffscraper.py survey --all --limit 6 --with-media # Agarra las siguientes 3
+
+
+### Este código es para cuando el token de Fieldforce se vence (cada 24hrs)
+.\.venv\Scripts\python.exe ffscraper.py token

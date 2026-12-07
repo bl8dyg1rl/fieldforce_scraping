@@ -1,0 +1,14 @@
+# credenciales y sesiones (nunca subir)
+.env
+sesion.json
+_token.txt
+cookies.txt
+localstorage.json
+
+# datos generados
+capturas/
+fotos/
+__pycache__/
+.venv/
+perfil/
+perfil-cdp/
