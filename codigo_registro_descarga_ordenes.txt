@@ -10,3 +10,9 @@
 
 ### Este código es para cuando el token de Fieldforce se vence (cada 24hrs)
 .\.venv\Scripts\python.exe ffscraper.py token
+
+### El código para seguir sacando OTs
+.\.venv\Scripts\python.exe ffscraper.py survey --all `
+>>   --workflow "Mantenimiento preventivo motogenerador" `
+>>   --faltantes-file faltantes_mantenimiento_preventivo_motogenerador.csv `
+>>   --limit 160 --with-media
