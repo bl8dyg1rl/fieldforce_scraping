@@ -30923,5 +30923,1415 @@
     "id": 4790,
     "name": "Acciones servicio - 5000 horas",
     "order": 12
+  },
+  "32628": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 0
+  },
+  "32627": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 1
+  },
+  "32629": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 2
+  },
+  "32630": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 3
+  },
+  "32631": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 4
+  },
+  "32632": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 5
+  },
+  "32633": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 6
+  },
+  "32634": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 7
+  },
+  "32635": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 8
+  },
+  "32636": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 9
+  },
+  "32637": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 10
+  },
+  "32638": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 11
+  },
+  "32639": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 12
+  },
+  "32640": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 13
+  },
+  "32641": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 14
+  },
+  "32642": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 15
+  },
+  "32643": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 16
+  },
+  "32644": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 17
+  },
+  "32645": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 18
+  },
+  "32646": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 19
+  },
+  "32647": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 20
+  },
+  "32648": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 21
+  },
+  "32649": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 22
+  },
+  "32650": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 23
+  },
+  "32651": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 24
+  },
+  "32652": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 25
+  },
+  "32653": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 26
+  },
+  "32654": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 27
+  },
+  "32655": {
+    "id": 4352,
+    "name": "LISTA DE VERIFICACIÓN SISTEMA FOTOVOLTAICO",
+    "order": 28
+  },
+  "32656": {
+    "id": 4353,
+    "name": "LISTA DE VERIFICACION PLANTA RECTIFICADORA",
+    "order": 0
+  },
+  "32657": {
+    "id": 4353,
+    "name": "LISTA DE VERIFICACION PLANTA RECTIFICADORA",
+    "order": 1
+  },
+  "32658": {
+    "id": 4353,
+    "name": "LISTA DE VERIFICACION PLANTA RECTIFICADORA",
+    "order": 2
+  },
+  "32659": {
+    "id": 4353,
+    "name": "LISTA DE VERIFICACION PLANTA RECTIFICADORA",
+    "order": 3
+  },
+  "32660": {
+    "id": 4353,
+    "name": "LISTA DE VERIFICACION PLANTA RECTIFICADORA",
+    "order": 4
+  },
+  "32661": {
+    "id": 4353,
+    "name": "LISTA DE VERIFICACION PLANTA RECTIFICADORA",
+    "order": 5
+  },
+  "32662": {
+    "id": 4353,
+    "name": "LISTA DE VERIFICACION PLANTA RECTIFICADORA",
+    "order": 6
+  },
+  "32663": {
+    "id": 4353,
+    "name": "LISTA DE VERIFICACION PLANTA RECTIFICADORA",
+    "order": 7
+  },
+  "32664": {
+    "id": 4353,
+    "name": "LISTA DE VERIFICACION PLANTA RECTIFICADORA",
+    "order": 8
+  },
+  "32665": {
+    "id": 4353,
+    "name": "LISTA DE VERIFICACION PLANTA RECTIFICADORA",
+    "order": 9
+  },
+  "32666": {
+    "id": 4353,
+    "name": "LISTA DE VERIFICACION PLANTA RECTIFICADORA",
+    "order": 10
+  },
+  "32667": {
+    "id": 4353,
+    "name": "LISTA DE VERIFICACION PLANTA RECTIFICADORA",
+    "order": 11
+  },
+  "32668": {
+    "id": 4353,
+    "name": "LISTA DE VERIFICACION PLANTA RECTIFICADORA",
+    "order": 12
+  },
+  "32669": {
+    "id": 4354,
+    "name": "LISTA DE VERIFICACIÓN BATERÍAS",
+    "order": 0
+  },
+  "32670": {
+    "id": 4354,
+    "name": "LISTA DE VERIFICACIÓN BATERÍAS",
+    "order": 1
+  },
+  "32671": {
+    "id": 4354,
+    "name": "LISTA DE VERIFICACIÓN BATERÍAS",
+    "order": 2
+  },
+  "32672": {
+    "id": 4354,
+    "name": "LISTA DE VERIFICACIÓN BATERÍAS",
+    "order": 3
+  },
+  "32673": {
+    "id": 4354,
+    "name": "LISTA DE VERIFICACIÓN BATERÍAS",
+    "order": 4
+  },
+  "32674": {
+    "id": 4354,
+    "name": "LISTA DE VERIFICACIÓN BATERÍAS",
+    "order": 5
+  },
+  "32675": {
+    "id": 4354,
+    "name": "LISTA DE VERIFICACIÓN BATERÍAS",
+    "order": 6
+  },
+  "32676": {
+    "id": 4354,
+    "name": "LISTA DE VERIFICACIÓN BATERÍAS",
+    "order": 7
+  },
+  "32677": {
+    "id": 4354,
+    "name": "LISTA DE VERIFICACIÓN BATERÍAS",
+    "order": 8
+  },
+  "32678": {
+    "id": 4354,
+    "name": "LISTA DE VERIFICACIÓN BATERÍAS",
+    "order": 9
+  },
+  "32679": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 0
+  },
+  "32680": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 1
+  },
+  "32681": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 2
+  },
+  "32682": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 3
+  },
+  "32683": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 4
+  },
+  "32684": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 5
+  },
+  "32685": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 6
+  },
+  "32686": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 7
+  },
+  "32687": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 8
+  },
+  "32688": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 9
+  },
+  "32689": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 10
+  },
+  "32690": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 11
+  },
+  "32691": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 12
+  },
+  "32692": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 13
+  },
+  "32693": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 14
+  },
+  "32694": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 15
+  },
+  "32695": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 16
+  },
+  "32696": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 17
+  },
+  "32697": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 18
+  },
+  "32698": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 19
+  },
+  "32699": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 20
+  },
+  "32700": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 21
+  },
+  "32701": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 22
+  },
+  "32702": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 23
+  },
+  "32703": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 24
+  },
+  "32704": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 25
+  },
+  "32705": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 26
+  },
+  "32706": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 27
+  },
+  "32707": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 28
+  },
+  "32708": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 29
+  },
+  "32709": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 30
+  },
+  "32710": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 31
+  },
+  "32711": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 32
+  },
+  "32712": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 33
+  },
+  "32713": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 34
+  },
+  "32715": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 35
+  },
+  "32716": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 36
+  },
+  "32717": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 37
+  },
+  "32718": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 38
+  },
+  "32719": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 39
+  },
+  "32720": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 40
+  },
+  "32721": {
+    "id": 4355,
+    "name": "LISTA DE VERIFICACIÓN GENERADOR DIESEL",
+    "order": 41
+  },
+  "32722": {
+    "id": 4356,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento de luces del g",
+    "order": 0
+  },
+  "32723": {
+    "id": 4356,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento de luces del g",
+    "order": 1
+  },
+  "32724": {
+    "id": 4356,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento de luces del g",
+    "order": 2
+  },
+  "32725": {
+    "id": 4356,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento de luces del g",
+    "order": 3
+  },
+  "32726": {
+    "id": 4356,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento de luces del g",
+    "order": 4
+  },
+  "32727": {
+    "id": 4356,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento de luces del g",
+    "order": 5
+  },
+  "32728": {
+    "id": 4356,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento de luces del g",
+    "order": 6
+  },
+  "32729": {
+    "id": 4357,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento Pesado de Grup",
+    "order": 0
+  },
+  "32730": {
+    "id": 4357,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento Pesado de Grup",
+    "order": 1
+  },
+  "32731": {
+    "id": 4357,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento Pesado de Grup",
+    "order": 2
+  },
+  "32732": {
+    "id": 4357,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento Pesado de Grup",
+    "order": 3
+  },
+  "32733": {
+    "id": 4357,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento Pesado de Grup",
+    "order": 4
+  },
+  "32734": {
+    "id": 4357,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento Pesado de Grup",
+    "order": 5
+  },
+  "32735": {
+    "id": 4357,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento Pesado de Grup",
+    "order": 6
+  },
+  "32736": {
+    "id": 4357,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento Pesado de Grup",
+    "order": 7
+  },
+  "32737": {
+    "id": 4357,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento Pesado de Grup",
+    "order": 8
+  },
+  "32738": {
+    "id": 4357,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento Pesado de Grup",
+    "order": 9
+  },
+  "32739": {
+    "id": 4357,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento Pesado de Grup",
+    "order": 10
+  },
+  "32740": {
+    "id": 4357,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento Pesado de Grup",
+    "order": 11
+  },
+  "32741": {
+    "id": 4357,
+    "name": "LISTA DE VERIFICACIÓN Mantenimiento Pesado de Grup",
+    "order": 12
+  },
+  "32742": {
+    "id": 4358,
+    "name": "Lista de comprobación HY-CONTROL",
+    "order": 0
+  },
+  "32743": {
+    "id": 4358,
+    "name": "Lista de comprobación HY-CONTROL",
+    "order": 1
+  },
+  "32744": {
+    "id": 4358,
+    "name": "Lista de comprobación HY-CONTROL",
+    "order": 2
+  },
+  "32745": {
+    "id": 4358,
+    "name": "Lista de comprobación HY-CONTROL",
+    "order": 3
+  },
+  "32746": {
+    "id": 4358,
+    "name": "Lista de comprobación HY-CONTROL",
+    "order": 4
+  },
+  "32747": {
+    "id": 4358,
+    "name": "Lista de comprobación HY-CONTROL",
+    "order": 5
+  },
+  "32748": {
+    "id": 4359,
+    "name": "Lista de verificación GABINETE HYBRICO",
+    "order": 0
+  },
+  "32749": {
+    "id": 4359,
+    "name": "Lista de verificación GABINETE HYBRICO",
+    "order": 1
+  },
+  "32750": {
+    "id": 4359,
+    "name": "Lista de verificación GABINETE HYBRICO",
+    "order": 2
+  },
+  "32751": {
+    "id": 4359,
+    "name": "Lista de verificación GABINETE HYBRICO",
+    "order": 3
+  },
+  "32752": {
+    "id": 4359,
+    "name": "Lista de verificación GABINETE HYBRICO",
+    "order": 4
+  },
+  "32753": {
+    "id": 4359,
+    "name": "Lista de verificación GABINETE HYBRICO",
+    "order": 5
+  },
+  "41733": {
+    "id": 4924,
+    "name": "Equipos de protección",
+    "order": 0
+  },
+  "45318": {
+    "id": 4924,
+    "name": "Equipos de protección",
+    "order": 1
+  },
+  "45322": {
+    "id": 4924,
+    "name": "Equipos de protección",
+    "order": 2
+  },
+  "41735": {
+    "id": 4924,
+    "name": "Equipos de protección",
+    "order": 3
+  },
+  "41655": {
+    "id": 4917,
+    "name": "Sistema de energía",
+    "order": 0
+  },
+  "41653": {
+    "id": 4917,
+    "name": "Sistema de energía",
+    "order": 1
+  },
+  "41654": {
+    "id": 4917,
+    "name": "Sistema de energía",
+    "order": 2
+  },
+  "41657": {
+    "id": 4917,
+    "name": "Sistema de energía",
+    "order": 3
+  },
+  "41659": {
+    "id": 4917,
+    "name": "Sistema de energía",
+    "order": 4
+  },
+  "41656": {
+    "id": 4917,
+    "name": "Sistema de energía",
+    "order": 5
+  },
+  "41658": {
+    "id": 4917,
+    "name": "Sistema de energía",
+    "order": 6
+  },
+  "41664": {
+    "id": 4917,
+    "name": "Sistema de energía",
+    "order": 7
+  },
+  "41663": {
+    "id": 4917,
+    "name": "Sistema de energía",
+    "order": 8
+  },
+  "41739": {
+    "id": 4917,
+    "name": "Sistema de energía",
+    "order": 9
+  },
+  "41738": {
+    "id": 4917,
+    "name": "Sistema de energía",
+    "order": 10
+  },
+  "41666": {
+    "id": 4917,
+    "name": "Sistema de energía",
+    "order": 11
+  },
+  "41667": {
+    "id": 4918,
+    "name": "Inversor Híbrido",
+    "order": 0
+  },
+  "41671": {
+    "id": 4918,
+    "name": "Inversor Híbrido",
+    "order": 1
+  },
+  "41670": {
+    "id": 4918,
+    "name": "Inversor Híbrido",
+    "order": 2
+  },
+  "41672": {
+    "id": 4918,
+    "name": "Inversor Híbrido",
+    "order": 3
+  },
+  "41669": {
+    "id": 4918,
+    "name": "Inversor Híbrido",
+    "order": 4
+  },
+  "41737": {
+    "id": 4918,
+    "name": "Inversor Híbrido",
+    "order": 5
+  },
+  "41676": {
+    "id": 4918,
+    "name": "Inversor Híbrido",
+    "order": 6
+  },
+  "41741": {
+    "id": 4918,
+    "name": "Inversor Híbrido",
+    "order": 7
+  },
+  "41677": {
+    "id": 4918,
+    "name": "Inversor Híbrido",
+    "order": 8
+  },
+  "41687": {
+    "id": 4919,
+    "name": "Banco de baterías",
+    "order": 0
+  },
+  "41681": {
+    "id": 4919,
+    "name": "Banco de baterías",
+    "order": 1
+  },
+  "41679": {
+    "id": 4919,
+    "name": "Banco de baterías",
+    "order": 2
+  },
+  "41684": {
+    "id": 4919,
+    "name": "Banco de baterías",
+    "order": 3
+  },
+  "41685": {
+    "id": 4919,
+    "name": "Banco de baterías",
+    "order": 4
+  },
+  "41686": {
+    "id": 4919,
+    "name": "Banco de baterías",
+    "order": 5
+  },
+  "41736": {
+    "id": 4919,
+    "name": "Banco de baterías",
+    "order": 6
+  },
+  "41734": {
+    "id": 4919,
+    "name": "Banco de baterías",
+    "order": 7
+  },
+  "41688": {
+    "id": 4919,
+    "name": "Banco de baterías",
+    "order": 8
+  },
+  "41683": {
+    "id": 4919,
+    "name": "Banco de baterías",
+    "order": 9
+  },
+  "41680": {
+    "id": 4919,
+    "name": "Banco de baterías",
+    "order": 10
+  },
+  "41682": {
+    "id": 4919,
+    "name": "Banco de baterías",
+    "order": 11
+  },
+  "41695": {
+    "id": 4919,
+    "name": "Banco de baterías",
+    "order": 12
+  },
+  "41694": {
+    "id": 4919,
+    "name": "Banco de baterías",
+    "order": 13
+  },
+  "41696": {
+    "id": 4920,
+    "name": "HY-CONTROL",
+    "order": 0
+  },
+  "41697": {
+    "id": 4920,
+    "name": "HY-CONTROL",
+    "order": 1
+  },
+  "41698": {
+    "id": 4920,
+    "name": "HY-CONTROL",
+    "order": 2
+  },
+  "41699": {
+    "id": 4920,
+    "name": "HY-CONTROL",
+    "order": 3
+  },
+  "41740": {
+    "id": 4920,
+    "name": "HY-CONTROL",
+    "order": 4
+  },
+  "41700": {
+    "id": 4920,
+    "name": "HY-CONTROL",
+    "order": 5
+  },
+  "41711": {
+    "id": 4921,
+    "name": "Contenedor/Gabinete",
+    "order": 0
+  },
+  "41704": {
+    "id": 4921,
+    "name": "Contenedor/Gabinete",
+    "order": 1
+  },
+  "41709": {
+    "id": 4921,
+    "name": "Contenedor/Gabinete",
+    "order": 2
+  },
+  "41705": {
+    "id": 4921,
+    "name": "Contenedor/Gabinete",
+    "order": 3
+  },
+  "41713": {
+    "id": 4921,
+    "name": "Contenedor/Gabinete",
+    "order": 4
+  },
+  "41715": {
+    "id": 4921,
+    "name": "Contenedor/Gabinete",
+    "order": 5
+  },
+  "41714": {
+    "id": 4922,
+    "name": "Red Electrica",
+    "order": 0
+  },
+  "41708": {
+    "id": 4922,
+    "name": "Red Electrica",
+    "order": 1
+  },
+  "41707": {
+    "id": 4922,
+    "name": "Red Electrica",
+    "order": 2
+  },
+  "41710": {
+    "id": 4922,
+    "name": "Red Electrica",
+    "order": 3
+  },
+  "41706": {
+    "id": 4922,
+    "name": "Red Electrica",
+    "order": 4
+  },
+  "41712": {
+    "id": 4923,
+    "name": "Sistema de Estructuras",
+    "order": 0
+  },
+  "41719": {
+    "id": 4923,
+    "name": "Sistema de Estructuras",
+    "order": 1
+  },
+  "41720": {
+    "id": 4923,
+    "name": "Sistema de Estructuras",
+    "order": 2
+  },
+  "41721": {
+    "id": 4923,
+    "name": "Sistema de Estructuras",
+    "order": 3
+  },
+  "41722": {
+    "id": 4923,
+    "name": "Sistema de Estructuras",
+    "order": 4
+  },
+  "41727": {
+    "id": 4923,
+    "name": "Sistema de Estructuras",
+    "order": 5
+  },
+  "41730": {
+    "id": 4923,
+    "name": "Sistema de Estructuras",
+    "order": 6
+  },
+  "41726": {
+    "id": 4923,
+    "name": "Sistema de Estructuras",
+    "order": 7
+  },
+  "41728": {
+    "id": 4923,
+    "name": "Sistema de Estructuras",
+    "order": 8
+  },
+  "45320": {
+    "id": 4923,
+    "name": "Sistema de Estructuras",
+    "order": 9
+  },
+  "45319": {
+    "id": 4923,
+    "name": "Sistema de Estructuras",
+    "order": 10
+  },
+  "45321": {
+    "id": 4923,
+    "name": "Sistema de Estructuras",
+    "order": 11
+  },
+  "41729": {
+    "id": 4923,
+    "name": "Sistema de Estructuras",
+    "order": 12
+  },
+  "45239": {
+    "id": 5110,
+    "name": "Sistema   de Almacenamiento de Energía en Batería (BESS)",
+    "order": 0
+  },
+  "45242": {
+    "id": 5110,
+    "name": "Sistema   de Almacenamiento de Energía en Batería (BESS)",
+    "order": 1
+  },
+  "45246": {
+    "id": 5110,
+    "name": "Sistema   de Almacenamiento de Energía en Batería (BESS)",
+    "order": 2
+  },
+  "45238": {
+    "id": 5110,
+    "name": "Sistema   de Almacenamiento de Energía en Batería (BESS)",
+    "order": 3
+  },
+  "45240": {
+    "id": 5110,
+    "name": "Sistema   de Almacenamiento de Energía en Batería (BESS)",
+    "order": 4
+  },
+  "45241": {
+    "id": 5110,
+    "name": "Sistema   de Almacenamiento de Energía en Batería (BESS)",
+    "order": 5
+  },
+  "45243": {
+    "id": 5110,
+    "name": "Sistema   de Almacenamiento de Energía en Batería (BESS)",
+    "order": 6
+  },
+  "45244": {
+    "id": 5110,
+    "name": "Sistema   de Almacenamiento de Energía en Batería (BESS)",
+    "order": 7
+  },
+  "45245": {
+    "id": 5110,
+    "name": "Sistema   de Almacenamiento de Energía en Batería (BESS)",
+    "order": 8
+  },
+  "45326": {
+    "id": 5110,
+    "name": "Sistema   de Almacenamiento de Energía en Batería (BESS)",
+    "order": 9
+  },
+  "45325": {
+    "id": 5110,
+    "name": "Sistema   de Almacenamiento de Energía en Batería (BESS)",
+    "order": 10
+  },
+  "40333": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 0
+  },
+  "40332": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 1
+  },
+  "40331": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 2
+  },
+  "40330": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 3
+  },
+  "40329": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 4
+  },
+  "40328": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 5
+  },
+  "40327": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 6
+  },
+  "40326": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 7
+  },
+  "40325": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 8
+  },
+  "40324": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 9
+  },
+  "40323": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 10
+  },
+  "40322": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 11
+  },
+  "40321": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 12
+  },
+  "40320": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 13
+  },
+  "40319": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 14
+  },
+  "40318": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 15
+  },
+  "40317": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 16
+  },
+  "40316": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 17
+  },
+  "40315": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 18
+  },
+  "40314": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 19
+  },
+  "40313": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 20
+  },
+  "40312": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 21
+  },
+  "40311": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 22
+  },
+  "40310": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 23
+  },
+  "40309": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 24
+  },
+  "40308": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 25
+  },
+  "40307": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 26
+  },
+  "40306": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 27
+  },
+  "40305": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 28
+  },
+  "40304": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 29
+  },
+  "40303": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 30
+  },
+  "40302": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 31
+  },
+  "40301": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 32
+  },
+  "40300": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 33
+  },
+  "40299": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 34
+  },
+  "40298": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 35
+  },
+  "40297": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 36
+  },
+  "40296": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 37
+  },
+  "40295": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 38
+  },
+  "40294": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 39
+  },
+  "40293": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 40
+  },
+  "40292": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 41
+  },
+  "40416": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 42
+  },
+  "40423": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 43
+  },
+  "40417": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 44
+  },
+  "40419": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 45
+  },
+  "40420": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 46
+  },
+  "40424": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 47
+  },
+  "40418": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 48
+  },
+  "40421": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 49
+  },
+  "40422": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 50
+  },
+  "40291": {
+    "id": 4776,
+    "name": "Motogenerador / Genset",
+    "order": 51
+  },
+  "40340": {
+    "id": 4777,
+    "name": "Acciones servicio - 1500 horas",
+    "order": 0
+  },
+  "40339": {
+    "id": 4777,
+    "name": "Acciones servicio - 1500 horas",
+    "order": 1
+  },
+  "40338": {
+    "id": 4777,
+    "name": "Acciones servicio - 1500 horas",
+    "order": 2
+  },
+  "40337": {
+    "id": 4777,
+    "name": "Acciones servicio - 1500 horas",
+    "order": 3
+  },
+  "40336": {
+    "id": 4777,
+    "name": "Acciones servicio - 1500 horas",
+    "order": 4
+  },
+  "40335": {
+    "id": 4777,
+    "name": "Acciones servicio - 1500 horas",
+    "order": 5
+  },
+  "40334": {
+    "id": 4777,
+    "name": "Acciones servicio - 1500 horas",
+    "order": 6
+  },
+  "40353": {
+    "id": 4778,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 0
+  },
+  "40352": {
+    "id": 4778,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 1
+  },
+  "40351": {
+    "id": 4778,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 2
+  },
+  "40350": {
+    "id": 4778,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 3
+  },
+  "40349": {
+    "id": 4778,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 4
+  },
+  "40348": {
+    "id": 4778,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 5
+  },
+  "40347": {
+    "id": 4778,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 6
+  },
+  "40346": {
+    "id": 4778,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 7
+  },
+  "40345": {
+    "id": 4778,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 8
+  },
+  "40344": {
+    "id": 4778,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 9
+  },
+  "40343": {
+    "id": 4778,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 10
+  },
+  "40342": {
+    "id": 4778,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 11
+  },
+  "40341": {
+    "id": 4778,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 12
+  },
+  "42485": {
+    "id": 4963,
+    "name": "Información",
+    "order": 0
+  },
+  "42486": {
+    "id": 4963,
+    "name": "Información",
+    "order": 1
+  },
+  "42483": {
+    "id": 4963,
+    "name": "Información",
+    "order": 2
+  },
+  "42484": {
+    "id": 4963,
+    "name": "Información",
+    "order": 3
   }
 }
