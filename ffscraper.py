@@ -1461,14 +1461,55 @@ CAMPOS_ORDEN = ["number", "token_id", "location", "workflow", "type",
                 "rejected_by_reviewer1", "rejected_on", "review_status",
                 "accepted_reviewer1", "rejected_reviewer1",
                 "accepted_reviewer2", "rejected_reviewer2",
-                "timeline_last", "actualizado"]
+                "timeline_last", "actualizado",
+                "task_type_form", "task_summary", "project", "timeline"]
+
+
+def actualizar_ordenes_csv(row: dict) -> None:
+    """Inserta/actualiza una fila en el ordenes.csv global sin duplicar."""
+    existentes: dict[str, dict] = {}
+    if ORDENES_CSV.exists():
+        with ORDENES_CSV.open(encoding="utf-8-sig", newline="") as f:
+            for r in csv.DictReader(f):
+                if r.get("number"):
+                    existentes[r["number"]] = {k: r.get(k, "") for k in CAMPOS_ORDEN}
+    existentes[row["number"]] = row
+    tmp = ORDENES_CSV.with_suffix(".tmp")
+    with tmp.open("w", newline="", encoding="utf-8-sig") as f:
+        w = csv.DictWriter(f, fieldnames=CAMPOS_ORDEN)
+        w.writeheader()
+        w.writerows(existentes.values())
+    os.replace(tmp, ORDENES_CSV)
+
 
 
 def fmt_ff(dt) -> str:
-    """20251031114137 -> 2025-10-31 11:41:37"""
-    s = str(dt or "")
+    """20251031114137 -> 2025-10-31 11:41:37. Tolera epoch s/ms e ISO."""
+    s = str(dt or "").strip()
+    if not s:
+        return ""
     if len(s) == 14 and s.isdigit():
         return f"{s[0:4]}-{s[4:6]}-{s[6:8]} {s[8:10]}:{s[10:12]}:{s[12:14]}"
+    if s.isdigit() and len(s) == 13:
+        try:
+            return datetime.fromtimestamp(int(s) / 1000).strftime("%Y-%m-%d %H:%M:%S")
+        except Exception:
+            return ""
+    if s.isdigit() and len(s) == 10:
+        try:
+            return datetime.fromtimestamp(int(s)).strftime("%Y-%m-%d %H:%M:%S")
+        except Exception:
+            return ""
+    m = re.search(r"/Date\((\d+)\)/", s)
+    if m:
+        try:
+            return datetime.fromtimestamp(int(m.group(1)) / 1000).strftime("%Y-%m-%d %H:%M:%S")
+        except Exception:
+            return ""
+    if "T" in s or "-" in s:
+        if re.match(r"^\d{4}-\d{2}-\d{2}T", s):
+            return s.replace("T", " ").split(".")[0][:19]
+        return s
     return ""
 
 
@@ -1556,19 +1597,15 @@ def guardar_orden(folder: Path, number: str, token_id: int,
         w.writerow(row)
 
     # ordenes.csv global: actualiza la fila de esta orden sin duplicar
-    existentes: dict[str, dict] = {}
-    if ORDENES_CSV.exists():
-        with ORDENES_CSV.open(encoding="utf-8-sig", newline="") as f:
-            for r in csv.DictReader(f):
-                if r.get("number"):
-                    existentes[r["number"]] = r
-    existentes[row["number"]] = row
-    tmp = ORDENES_CSV.with_suffix(".tmp")
-    with tmp.open("w", newline="", encoding="utf-8-sig") as f:
-        w = csv.DictWriter(f, fieldnames=CAMPOS_ORDEN)
-        w.writeheader()
-        w.writerows(existentes.values())
-    os.replace(tmp, ORDENES_CSV)
+    actualizar_ordenes_csv(row)
+
+
+def _pick(d: dict, keys: list) -> str:
+    for k in keys:
+        v = d.get(k)
+        if v not in (None, ""):
+            return str(v)
+    return ""
 
 
 def procesar_survey(req, tok: str, token_id: int, number: str,
@@ -2020,6 +2057,17 @@ def fetch_tasks(req, tok: str, task_type_id: int, pages: int = 0,
         items = d.get("TaskList") or []
         if not items:
             break
+        by_assignee: dict = {}
+        for a in d.get("TaskAssignees") or []:
+            by_assignee.setdefault(a.get("TaskId"), []).append(a)
+        by_location: dict = {}
+        for loc in d.get("TaskLocations") or []:
+            by_location.setdefault(loc.get("TaskId"), []).append(loc)
+        for it in items:
+            it["_assignees"] = by_assignee.get(it.get("TaskId"), [])
+            it["_locations"] = by_location.get(it.get("TaskId"), [])
+            it["_udf"] = [u for u in (d.get("UserDefinedFieldsResponses") or [])
+                          if u.get("TaskId") == it.get("TaskId")]
         out.extend(items)
         total = items[0].get("TotalCount") or d.get("TotalCount") or 0
         page += 1
@@ -2037,9 +2085,31 @@ def get_task_survey(req, tok: str, task_id: int) -> dict:
                       {"TaskId": task_id, **_session_fields(tok)})
 
 
+def get_task_timeline(req, tok: str, task_id: int) -> dict:
+    payload = {"TaskId": task_id, "ToDate": 0, "FromDate": 0,
+               "ShowApprovalTimeline": False, **_session_fields(tok)}
+    return _post_json(req, "/api/TaskManagement/GetTaskStatusTimeline", payload)
+
+
+def normalizar_timeline(timeline: list) -> list[dict]:
+    out = []
+    for t in timeline or []:
+        out.append({
+            "status": str(t.get("Status") or "").strip(),
+            "created_by": str(t.get("CreatedBy") or "").strip(),
+            "created_on": (fmt_ff(t.get("CreatedOn"))
+                           if str(t.get("CreatedOn") or "").strip() else ""),
+            "category_id": t.get("CategoryId"),
+            "order_index": t.get("OrderIndex"),
+            "raw": t,
+        })
+    return out
+
+
 def procesar_task(req, tok: str, task: dict, with_media: bool,
                   media_delay: float, min_bytes: int, workers: int,
-                  faltantes_path: Path | None) -> dict:
+                  faltantes_path: Path | None,
+                  task_type_name: str = "") -> dict:
     task_id = int(task.get("TaskId") or 0)
     number = task.get("TaskNumber") or f"TASK_{task_id}"
     safe = re.sub(r"[^A-Za-z0-9._-]+", "_", str(number))
@@ -2047,6 +2117,13 @@ def procesar_task(req, tok: str, task: dict, with_media: bool,
     folder.mkdir(parents=True, exist_ok=True)
 
     s = get_task_survey(req, tok, task_id)
+    timeline: list[dict] = []
+    try:
+        tl = get_task_timeline(req, tok, task_id)
+        timeline = normalizar_timeline(tl.get("StatusTimelinelist") or [])
+    except Exception as exc:
+        log(f"    aviso: timeline no disponible ({str(exc).splitlines()[0][:90]})")
+    timeline_desc = list(reversed(timeline))
     questions = s.get("Questions") or []
     responses = {r.get("QuestionId"): r for r in (s.get("Responses") or [])}
     sections = {x.get("SectionId"): x.get("Section", "") for x in (s.get("Sections") or [])}
@@ -2110,6 +2187,74 @@ def procesar_task(req, tok: str, task: dict, with_media: bool,
         "listado": task,
         "survey_counts": consolidado["counts"],
     }, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # ---------- orden.json / orden.csv (resumen tipo Overview) ----------
+    def uniq(valores) -> list[str]:
+        out: list[str] = []
+        for v in valores:
+            v = str(v or "").strip()
+            if v and v not in out:
+                out.append(v)
+        return out
+
+    resumen_tarea = _pick(task, ["TaskSummary", "Description", "Summary"])
+    if not resumen_tarea:
+        for u in task.get("_udf") or []:
+            qt = str(u.get("QuestionText") or "").lower()
+            if "summary" in qt or "resumen" in qt:
+                resumen_tarea = str(u.get("ResponseValue") or "").strip()
+                if resumen_tarea:
+                    break
+
+    locs = uniq(_pick(x, ["EntityCode", "EntityName", "LocationCode", "SiteCode",
+                          "LocationName", "SiteName", "Location", "Name", "Code"])
+                for x in (task.get("_locations") or []))
+    assigns = uniq(_pick(x, ["Assignee", "Name", "FullName", "EmpFullName",
+                             "EmployeeName", "UserName", "Initials", "Value"])
+                   for x in (task.get("_assignees") or []))
+    depts = uniq(_pick(x, ["DepartmentName", "Department", "DepartmentTitle"])
+                 for x in (task.get("_assignees") or []))
+
+    row = {
+        "number": number,
+        "token_id": task_id,
+        "location": "; ".join(locs),
+        "workflow": _pick(task, ["WorkFlow", "Workflow"]),
+        "type": task_type_name or "",
+        "planned_date": fmt_ff(task.get("PlannedDate") or task.get("DueDate") or ""),
+        "status": _pick(task, ["Status"]),
+        "created_by": _pick(task, ["CreatedBy", "CreatedByName", "CreatedByUser",
+                                   "CreatedByUserName", "CreatorName"]),
+        "created_on": fmt_ff(task.get("CreatedOn")),
+        "completed_date": fmt_ff(task.get("CompletedDate") or task.get("CompletedOn") or ""),
+        "assigned_to": "; ".join(assigns),
+        "assignee_departments": "; ".join(depts),
+        "description": resumen_tarea,
+        "last_activity_on": fmt_ff(task.get("LastActivityOn") or ""),
+        "last_activity_by": _pick(task, ["LastActivityBy", "UpdatedBy", "ModifiedBy"]),
+        "rejected_by_reviewer1": "", "rejected_on": "", "review_status": "",
+        "accepted_reviewer1": "", "rejected_reviewer1": "",
+        "accepted_reviewer2": "", "rejected_reviewer2": "",
+        "timeline_last": " | ".join(
+            f"{x['status']} ({x['created_by']}) {x['created_on']}" for x in timeline_desc[:3]),
+        "actualizado": ts(),
+        "task_type_form": _pick(task, ["FormType", "SurveyName", "TaskTypeForm"]),
+        "task_summary": resumen_tarea,
+        "project": _pick(task, ["ProjectName", "Project"]),
+        "timeline": " ; ".join(
+            f"{x['status']} | {x['created_by']} | {x['created_on']}" for x in timeline_desc),
+    }
+    (folder / "orden.json").write_text(json.dumps({
+        "listado": task,
+        "csv": row,
+        "tipo": "task",
+        "timeline": timeline,
+    }, ensure_ascii=False, indent=2), encoding="utf-8")
+    with (folder / "orden.csv").open("w", newline="", encoding="utf-8-sig") as f:
+        w = csv.DictWriter(f, fieldnames=CAMPOS_ORDEN)
+        w.writeheader()
+        w.writerow(row)
+    actualizar_ordenes_csv(row)
 
     media_all = [m for v in media_by_q.values() for m in v]
     media_stats = {"ok": 0, "skip": 0, "fail": 0, "missing": 0, "total": 0, "errores": []}
@@ -2182,7 +2327,7 @@ def cmd_tasks(args) -> None:
                 r = con_reintentos(
                     lambda: procesar_task(req, tok, task, args.with_media,
                                           args.media_delay, args.min_bytes,
-                                          args.workers, falt_path),
+                                          args.workers, falt_path, tipo_nombre),
                     intentos=3,
                 )
                 seg = round(time.monotonic() - t0, 1)
