@@ -33203,5 +33203,395 @@
     "id": 4398,
     "name": "Red Electrica",
     "order": 4
+  },
+  "33231": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 0
+  },
+  "33232": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 1
+  },
+  "33233": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 2
+  },
+  "33234": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 3
+  },
+  "33235": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 4
+  },
+  "33236": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 5
+  },
+  "33237": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 6
+  },
+  "40368": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 7
+  },
+  "40372": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 8
+  },
+  "40364": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 9
+  },
+  "40360": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 10
+  },
+  "33238": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 11
+  },
+  "40361": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 12
+  },
+  "33240": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 13
+  },
+  "33241": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 14
+  },
+  "33242": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 15
+  },
+  "33243": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 16
+  },
+  "40373": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 17
+  },
+  "33245": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 18
+  },
+  "33246": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 19
+  },
+  "33247": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 20
+  },
+  "33248": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 21
+  },
+  "33249": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 22
+  },
+  "33250": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 23
+  },
+  "33251": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 24
+  },
+  "33252": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 25
+  },
+  "33253": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 26
+  },
+  "40369": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 27
+  },
+  "40385": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 28
+  },
+  "40355": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 29
+  },
+  "33257": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 30
+  },
+  "33258": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 31
+  },
+  "33259": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 32
+  },
+  "33260": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 33
+  },
+  "40366": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 34
+  },
+  "40365": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 35
+  },
+  "40357": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 36
+  },
+  "40362": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 37
+  },
+  "33265": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 38
+  },
+  "33266": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 39
+  },
+  "33267": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 40
+  },
+  "33268": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 41
+  },
+  "33269": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 42
+  },
+  "33270": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 43
+  },
+  "33271": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 44
+  },
+  "40367": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 45
+  },
+  "40375": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 46
+  },
+  "40356": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 47
+  },
+  "40374": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 48
+  },
+  "40358": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 49
+  },
+  "40354": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 50
+  },
+  "40370": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 51
+  },
+  "40363": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 52
+  },
+  "40376": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 53
+  },
+  "40359": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 54
+  },
+  "40371": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 55
+  },
+  "33272": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 56
+  },
+  "33273": {
+    "id": 4411,
+    "name": "Motogenerador / Genset",
+    "order": 57
+  },
+  "33294": {
+    "id": 4412,
+    "name": "Acciones servicio - 1500 horas",
+    "order": 0
+  },
+  "33295": {
+    "id": 4412,
+    "name": "Acciones servicio - 1500 horas",
+    "order": 1
+  },
+  "33296": {
+    "id": 4412,
+    "name": "Acciones servicio - 1500 horas",
+    "order": 2
+  },
+  "33297": {
+    "id": 4412,
+    "name": "Acciones servicio - 1500 horas",
+    "order": 3
+  },
+  "33298": {
+    "id": 4412,
+    "name": "Acciones servicio - 1500 horas",
+    "order": 4
+  },
+  "33299": {
+    "id": 4412,
+    "name": "Acciones servicio - 1500 horas",
+    "order": 5
+  },
+  "33300": {
+    "id": 4412,
+    "name": "Acciones servicio - 1500 horas",
+    "order": 6
+  },
+  "33301": {
+    "id": 4413,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 0
+  },
+  "33302": {
+    "id": 4413,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 1
+  },
+  "33303": {
+    "id": 4413,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 2
+  },
+  "33304": {
+    "id": 4413,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 3
+  },
+  "33305": {
+    "id": 4413,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 4
+  },
+  "33306": {
+    "id": 4413,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 5
+  },
+  "33307": {
+    "id": 4413,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 6
+  },
+  "33308": {
+    "id": 4413,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 7
+  },
+  "33309": {
+    "id": 4413,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 8
+  },
+  "33310": {
+    "id": 4413,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 9
+  },
+  "33311": {
+    "id": 4413,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 10
+  },
+  "33312": {
+    "id": 4413,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 11
+  },
+  "33313": {
+    "id": 4413,
+    "name": "Acciones servicio - 5000 horas",
+    "order": 12
   }
 }
